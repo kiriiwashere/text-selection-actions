@@ -1,0 +1,8 @@
+{
+    "display_name": "Text Selection Actions (Lite)",
+    "loading_order": 50,
+    "js": "index.js",
+    "css": "style.css",
+    "author": "kirii",
+    "version": "1.0.0"
+}

@@ -1,0 +1,30 @@
+.ts-ctx-menu {
+    position: fixed;
+    z-index: 10000;
+    background-color: var(--grey30);
+    border: 1px solid var(--grey60);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    border-radius: 5px;
+    padding: 5px 0;
+    min-width: 120px;
+    font-family: var(--font-family);
+    color: var(--text-color);
+}
+
+.ts-ctx-item {
+    padding: 8px 15px;
+    cursor: pointer;
+    list-style: none;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.ts-ctx-item:hover {
+    background-color: var(--grey60);
+}
+
+.ts-ctx-divider {
+    height: 1px;
+    background-color: var(--grey60);
+    margin: 5px 0;
+}
